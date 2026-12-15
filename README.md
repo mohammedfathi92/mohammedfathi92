@@ -7,6 +7,14 @@
 [![Location](https://img.shields.io/badge/Cairo%2C%20Egypt-0F172A?style=for-the-badge&logo=googlemaps&logoColor=22D3EE)](https://mozidan.me)
 [![Available](https://img.shields.io/badge/Open%20to%20Remote%20Contracts-059669?style=for-the-badge&logo=handshake&logoColor=white)](mailto:Mohammedfathi2100@gmail.com)
 
+<br/>
+
+**I work across GitHub & Bitbucket** (most client/company work is private).
+
+[![GitHub · this profile](https://img.shields.io/badge/GitHub-mohammedfathi92-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammedfathi92)
+[![GitHub · other account](https://img.shields.io/badge/GitHub-mohammedfathi2100-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammedfathi2100)
+[![Bitbucket](https://img.shields.io/badge/Bitbucket-Private%20work-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)](https://bitbucket.org)
+
 ---
 
 ### Who I am
